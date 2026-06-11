@@ -1,0 +1,1 @@
+# exercise-domain-generatorOCM110626
